@@ -1,0 +1,319 @@
+:root
+{
+    --white:  #F5D5E0;
+    --blue:   #6667AB;
+    --pink:   #7B337E;
+    --purple: #420D4B;
+    --dark:   #210635;
+}
+
+@font-face 
+{
+    font-family: 'HarryP';
+    src: url('HARRYP__.TTF') format('truetype');
+}
+
+body
+{
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background-image: linear-gradient(#210635, #420D4B, #7B337E, #6667AB, #6667AB, #7B337E, #420D4B, #210635);
+}
+
+.principal
+{
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;       /* ocupa 100% da altura da tela */
+    margin: 0 auto;
+}
+
+.principal a
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: default;
+}
+
+.principal img
+{
+    width: 25%;
+    filter: drop-shadow(0 0 10px #F5D5E0);
+    border-radius: 80px;
+}
+
+.principal img:hover
+{
+    filter: drop-shadow(0 0 10px #420D4B);
+    cursor: pointer;
+}
+
+.principal h1
+{
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    color: var(--dark);
+    text-shadow: 0 0 8px var(--white);
+    font-family: 'HarryP', serif;
+    letter-spacing: 3px;
+}
+
+#pesquisa
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container
+{
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem;
+    border-radius: 20px;
+    box-shadow: 0 0 15px var(--purple);
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.container:hover
+{
+    box-shadow: 0 0 15px var(--dark); 
+}
+
+.container h1
+{
+    color: var(--dark);
+    text-shadow: 0 0 2px var(--pink);
+    font-family: 'HarryP', serif;
+    letter-spacing: 2px;
+    font-size: 2.5rem;
+}
+
+.character,
+.house, .birth, .patronus
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 6px;
+}
+
+form input
+{
+    padding: 8px;
+    border-radius: 6px;
+    border: none;
+    width: 15rem;
+    height: 1.5rem;
+    color: var(--dark);
+    background-color: var(--white);
+}
+
+form label
+{
+    font-size: 1.2rem;
+    color: var(--dark);
+    text-shadow: 0 0 2px var(--purple);
+    margin-left: 3px;
+}
+
+.btnOpen
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btnClose
+{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+#btnClose
+{
+    background: none;
+    border: none;
+    filter: drop-shadow(0 0 2px var(--dark));
+    margin-top: 5px;
+}
+
+#btnOpen
+{
+    padding: 8px;
+    height: 2.1rem;
+    width: 5rem;
+    border-radius: 8px;
+    border: none;
+    background-color: var(--purple);
+    color: var(--white);
+    font-size: 0.9rem;
+    box-sizing: border-box;
+    margin-top: 10px;
+}
+
+#btnOpen:hover
+{
+    cursor: pointer;
+    background-color: var(--pink);
+}
+
+#imageContainer
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    filter: drop-shadow(0 0 5px var(--dark));
+    margin-bottom: -5px;
+}
+
+#imageContainer img
+{
+    display: block;  /* remove o espaço inline padrão das imagens */
+    margin-bottom: -20px;
+    width: 150px;
+    height: 200px;
+    object-fit: cover; /* recorta a imagem para caber sem distorcer */
+    border-radius: 8px;
+}
+
+#nameCharacter
+{
+    font-size: 2.5rem;
+    text-align: center;
+    color: var(--dark);
+    font-family: 'HarryP', serif;
+    text-shadow: 0 0 1px var(--pink);
+}
+
+#dialog
+{
+    box-sizing: border-box;
+    border: none;
+    box-shadow: 0 0 15px var(--purple);
+    border-radius: 10px;
+    padding: 0;
+    background-image: linear-gradient(#7B337E, #6667AB, #6667AB, #7B337E);
+}
+
+.row
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+#personagem
+{
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    padding: 16px 16px 16px 16px; /* você controla o espaço */
+}
+
+#foto
+{
+    margin-right: 50px;
+    margin-top: 32px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.fechar
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.row label
+{
+    color: var(--white);
+    margin-bottom: 2px;
+}
+
+.row input
+{
+    border: solid;
+    border-color: var(--white);
+    font-size: 1.1rem;
+    text-align: center;
+    color: var(--dark);
+}
+
+
+@media (max-width: 600px)
+{
+   .principal h1
+   {
+        font-size: 1.5rem;
+   } 
+
+   .principal img
+   {
+        width: 50%;
+   }
+
+   .container h1
+   {
+        font-size: 1.7rem;
+   }
+
+   .container
+   {
+        padding: 1rem;
+   }
+
+   .container label
+   {
+     font-size: 1rem;
+   }
+
+   #btnOpen
+   {
+        font-size: 0.8rem;
+   }
+
+   #personagem
+   {
+        display: flex;
+        flex-direction: column;
+   }
+
+   #foto
+   {
+        margin: 0 0 -20px 0;
+   }
+
+   .row
+   {
+        margin-top: 0;
+   }
+}
+
+@media (max-width: 900px)
+{
+    .principal img
+    {
+        width: 40%;
+    }
+
+    .principal h1
+    {
+        font-size: 2rem;
+    }
+}
