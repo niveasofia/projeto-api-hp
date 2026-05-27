@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>HP</title>
+    <link rel='stylesheet' href='style.css'>
+</head>
+<body id="pesquisa">
+    <form method="get" action=".">
+        <div class="container">
+            <h1>Informe um Personagem</h1>
+            <!-- CAMPO DE PESQUISA -->
+            <div class="space">
+                <div class="character">
+                    <label for="inputCharacter">Character</label>
+                    <input type="text" class="form-control" id="character">
+                </div>
+                <div class="btnOpen"> 
+                    <button id="btnOpen" type="button">Entrar</button>
+                </div>
+            </div>
+        </div>
+        <!-- INFORMAÇÕES DO PERSONAGEM -->
+        <div id="dig">
+            <dialog id="dialog" class="dig">
+                <div class="btnClose">
+                            <button id="btnClose" type="button">❌</button>
+                        </div>
+                <div id="personagem">
+                    <div id="foto">
+                        <div id="imageContainer"></div>
+                        <p id="nameCharacter"></p>
+                    </div>
+                    <div class="fechar">
+                        <div class="row">
+                            <div class="house">
+                                <label for="house">It belongs to the House</label>
+                                <input type="text" class="form-control" id="house" placeholder="Gryffindor">
+                            </div>
+                            <div class="birth">
+                                <label for="inputBirth">Date of Birth</label>
+                                <input type="text" class="form-control" id="birth" placeholder="yy/yy/yyyy">
+                            </div>
+                            <div class="patronus">
+                                <label for="inputPatronus">Patronus</label>
+                                <input type="text" class="form-control" id="patronus">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </dialog>
+        </div>
+    </form>
+    <script src="script.js"></script>
+</body>
+</html>
